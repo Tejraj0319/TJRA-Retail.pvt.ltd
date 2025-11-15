@@ -1,0 +1,41 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# Runtime data
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+*.tar
+*.env
+
+# VS Code
+.vscode/
+
+# Mac / Windows files
+*.swp
+*.swo
+
+# MongoDB / Redis data (if any local dump folders)
+data/
+dump/
